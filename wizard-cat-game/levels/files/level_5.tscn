@@ -58,7 +58,7 @@ position = Vector2(512, -192)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("4_iyljo")
-lockables = [NodePath("../Room2/Door"), NodePath("Chest"), NodePath("Door3")]
+lockables = [NodePath("Door"), NodePath("Chest"), NodePath("Door3"), NodePath("Cauldron")]
 visible_on_enter = true
 connected_rooms = [NodePath("../Room3"), NodePath("../Room2")]
 metadata/_custom_type_script = "uid://r7m3l5eq4nij"
@@ -125,12 +125,20 @@ enemy_scene = ExtResource("9_pasty")
 waves = Array[ExtResource("10_pw5bp")]([ExtResource("13_2uni3")])
 metadata/_custom_type_script = "uid://d087k21va4dnw"
 
+[node name="Cauldron" parent="Room1" unique_id=1010634097 instance=ExtResource("15_no5bm")]
+position = Vector2(200, -240)
+
+[node name="Door" parent="Room1" unique_id=757083471 instance=ExtResource("6_npym2")]
+position = Vector2(-592, 144)
+rotation = 1.5707964
+scale = Vector2(3, 1)
+
 [node name="Room2" type="Area2D" parent="." unique_id=1041433148 node_paths=PackedStringArray("lockables", "connected_rooms")]
 position = Vector2(-256, -64)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("4_iyljo")
-lockables = [NodePath("Door"), NodePath("Door2")]
+lockables = [NodePath("../Room1/Door"), NodePath("Door2")]
 connected_rooms = [NodePath("../Room3"), NodePath("../Room1")]
 metadata/_custom_type_script = "uid://r7m3l5eq4nij"
 
@@ -142,11 +150,6 @@ metadata/_edit_lock_ = true
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Room2" unique_id=460543447]
 visible = false
 polygon = PackedVector2Array(-304, -240, 144, -240, 144, 48, -80, 48, -80, -80, -304, -80)
-
-[node name="Door" parent="Room2" unique_id=757083471 instance=ExtResource("6_npym2")]
-position = Vector2(176, 16)
-rotation = 1.5707964
-scale = Vector2(3, 1)
 
 [node name="EnemySpawner" type="Marker2D" parent="Room2" unique_id=612590576]
 position = Vector2(32, -128)
