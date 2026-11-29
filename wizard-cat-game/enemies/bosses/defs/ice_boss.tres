@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bof80j5oc6jsp" path="res://enemies/bosses/attacks/boss_attack.gd" id="1_rad08"]
 [ext_resource type="Script" uid="uid://qiyo0f705gt" path="res://loot/loot_type.gd" id="2_f8pq2"]
-[ext_resource type="Resource" uid="uid://rgu3da2tsg6y" path="res://shooting/bullet_types/cold_cone.tres" id="2_tqs7b"]
+[ext_resource type="Resource" uid="uid://duw8u166qma1k" path="res://shooting/bullet_types/enemy_cold_cone.tres" id="2_wsbyc"]
 [ext_resource type="Script" uid="uid://drq0y0x2llhhg" path="res://loot/weighted_loot.gd" id="3_gfyy8"]
 [ext_resource type="Resource" uid="uid://8ou32872hvt4" path="res://shooting/firing_patterns/enemy_default.tres" id="3_of4go"]
 [ext_resource type="Script" uid="uid://cmna1iq5h5oq7" path="res://enemies/bosses/defs/boss_def.gd" id="4_tqs7b"]
@@ -12,7 +12,7 @@
 
 [sub_resource type="Resource" id="Resource_f8pq2"]
 script = ExtResource("1_rad08")
-bullet = ExtResource("2_tqs7b")
+bullet = ExtResource("2_wsbyc")
 pattern = ExtResource("3_of4go")
 metadata/_custom_type_script = "uid://bof80j5oc6jsp"
 

@@ -135,7 +135,7 @@ position = Vector2(-96, -304)
 position = Vector2(896, 64)
 collision_mask = 2
 script = ExtResource("3_v5uil")
-lockables = [NodePath("../Room1/Door2"), NodePath("Door")]
+lockables = [NodePath("../Room1/Door2"), NodePath("Door"), NodePath("Cauldron")]
 connected_rooms = [NodePath("../Room4")]
 metadata/_custom_type_script = "uid://r7m3l5eq4nij"
 
@@ -287,7 +287,7 @@ position = Vector2(384, -80)
 position = Vector2(1536, -64)
 collision_mask = 2
 script = ExtResource("3_v5uil")
-lockables = [NodePath("Door"), NodePath("../Room3/Door"), NodePath("../Room2/Door"), NodePath("Chest"), NodePath("Chest2"), NodePath("Chest3"), NodePath("Chest4")]
+lockables = [NodePath("Door"), NodePath("../Room3/Door"), NodePath("../Room2/Door"), NodePath("Chest"), NodePath("Chest2"), NodePath("Chest3"), NodePath("Chest4"), NodePath("Cauldron")]
 connected_rooms = [NodePath("../Room5")]
 metadata/_custom_type_script = "uid://r7m3l5eq4nij"
 

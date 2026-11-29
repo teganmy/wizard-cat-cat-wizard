@@ -92,7 +92,7 @@ modulate = Color(1, 0, 1, 1)
 position = Vector2(208, -208)
 
 [node name="Cauldron" parent="Room1" unique_id=1010634097 instance=ExtResource("16_7gg6n")]
-position = Vector2(200, 14)
+position = Vector2(-40, -16)
 
 [node name="Door" parent="Room1" unique_id=1028334009 instance=ExtResource("6_7fk4o")]
 position = Vector2(81, 240)
@@ -272,13 +272,13 @@ waves = Array[ExtResource("9_qquu4")]([ExtResource("10_kkd2m"), ExtResource("19_
 metadata/_custom_type_script = "uid://d087k21va4dnw"
 
 [node name="Chest" parent="Room4" unique_id=819983039 instance=ExtResource("14_dq2bf")]
-position = Vector2(696, 815)
+position = Vector2(784, 528)
 
 [node name="Chest3" parent="Room4" unique_id=1081574207 instance=ExtResource("14_dq2bf")]
-position = Vector2(925, 816)
+position = Vector2(856, 528)
 
 [node name="Chest2" parent="Room4" unique_id=719171599 instance=ExtResource("14_dq2bf")]
-position = Vector2(1164, 815)
+position = Vector2(928, 528)
 
 [node name="BossRoom" type="Area2D" parent="." unique_id=229873066 node_paths=PackedStringArray("boss_spawner", "lockables")]
 collision_mask = 2
