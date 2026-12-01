@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="LootType" format=3 uid="uid://bnaea4sn051e1"]
+
+[ext_resource type="Resource" uid="uid://ddaryxgm2ilj4" path="res://shooting/secondary_attacks/explosion.tres" id="1_pkqf7"]
+[ext_resource type="Script" uid="uid://qiyo0f705gt" path="res://loot/loot_type.gd" id="2_i1hb7"]
+[ext_resource type="Texture2D" uid="uid://dbt00pth7j4ml" path="res://assets/spiderweb.png" id="3_pkqf7"]
+
+[resource]
+script = ExtResource("2_i1hb7")
+name = "Grenade"
+sprite = ExtResource("3_pkqf7")
+value = 0
+attack = ExtResource("1_pkqf7")
+metadata/_custom_type_script = "uid://qiyo0f705gt"

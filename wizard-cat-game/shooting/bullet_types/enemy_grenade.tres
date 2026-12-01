@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="BulletType" format=3 uid="uid://p2b2w5ewy8c0"]
+
+[ext_resource type="PackedScene" uid="uid://cjrcsfbktgvmi" path="res://shooting/explosion.tscn" id="1_hegjx"]
+[ext_resource type="Script" uid="uid://dnqcg6lff1m84" path="res://shooting/bullet_types/bullet_type.gd" id="2_153su"]
+[ext_resource type="Texture2D" uid="uid://c4kcmbo5n5jnc" path="res://assets/grenade.png" id="3_0cc0y"]
+
+[sub_resource type="Curve" id="Curve_1t3gb"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.58510643, 0), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[resource]
+script = ExtResource("2_153su")
+sprite = ExtResource("3_0cc0y")
+modulate = Color(0.62352943, 0.91764706, 0, 1)
+particle_modulate = Color(0.62352943, 0.91764706, 0, 1)
+payload = ExtResource("1_hegjx")
+lifetime = 2.0
+speed_curve = SubResource("Curve_1t3gb")
+collision_layer = null
+collision_mask = 9
+hitbox_layer = null
+hitbox_mask = 8
+metadata/_custom_type_script = "uid://dnqcg6lff1m84"

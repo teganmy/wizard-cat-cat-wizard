@@ -62,6 +62,8 @@ func _physics_process(_delta: float) -> void:
 		STATE.ALIVE:
 			if not is_instance_valid(target):
 				target = get_tree().get_first_node_in_group(target_group)
+				if target == null:
+					return
 			var max_error: float = global_position.distance_to(target.global_position) - max_target_distance
 			var min_error: float = min_target_distance - global_position.distance_to(target.global_position)
 			if max_error > distance_tolerance:
@@ -85,6 +87,8 @@ func _physics_process(_delta: float) -> void:
 func _attack() -> void:
 	match state:
 		STATE.ALIVE:
+			if not is_instance_valid(target):
+				return
 			if global_position.distance_to(target.global_position) < attack_distance:
 				var attack = attacks.pick_random()
 				shooter.configure(attack.bullet, attack.pattern)

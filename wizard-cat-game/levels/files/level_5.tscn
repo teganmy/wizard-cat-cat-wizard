@@ -330,5 +330,4 @@ metadata/_edit_lock_ = true
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=1025132179]
 stream = ExtResource("24_2uni3")
 autoplay = true
-stream_paused = true
 parameters/looping = true

@@ -19,6 +19,8 @@ func _ready() -> void:
 		configure(bullet_type, firing_pattern)
 		
 func configure(new_type: BulletType, new_pattern: FiringPattern) -> void:
+	if new_type == null or new_pattern == null:
+		return
 	bullet_type = new_type
 	firing_pattern = new_pattern
 	if bullet_type.custom_bullet_scene:
@@ -29,7 +31,7 @@ func configure(new_type: BulletType, new_pattern: FiringPattern) -> void:
 	
 func fire(target: Vector2) -> Array[Node2D]:
 	var bullets: Array[Node2D] = []
-	if firing_pattern == null or bullet_scene == null:
+	if firing_pattern == null or bullet_scene == null or bullet_type == null:
 		return bullets
 	match state:
 		STATE.READY:

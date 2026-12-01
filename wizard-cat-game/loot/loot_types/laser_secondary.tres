@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="LootType" format=3 uid="uid://qe76nsftp0ek"]
+
+[ext_resource type="Resource" uid="uid://bktoofq06ajhu" path="res://shooting/secondary_attacks/laser.tres" id="1_ehrry"]
+[ext_resource type="Script" uid="uid://qiyo0f705gt" path="res://loot/loot_type.gd" id="2_shw2l"]
+[ext_resource type="Texture2D" uid="uid://vxa4jdx06l7s" path="res://assets/firework.png" id="3_ehrry"]
+
+[resource]
+script = ExtResource("2_shw2l")
+name = "Laser"
+sprite = ExtResource("3_ehrry")
+value = 0
+attack = ExtResource("1_ehrry")
+metadata/_custom_type_script = "uid://qiyo0f705gt"
