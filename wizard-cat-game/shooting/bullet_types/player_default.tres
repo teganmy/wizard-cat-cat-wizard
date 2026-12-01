@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BulletType" format=3 uid="uid://d4lh65x68250r"]
 
-[ext_resource type="AudioStream" uid="uid://d38vp07xmsij7" path="res://assets/audio/newscifi/lowFrequency_explosion_000.ogg" id="1_0ltun"]
+[ext_resource type="AudioStream" uid="uid://cil7g2vxrxl36" path="res://assets/audio/newscifi/explosionCrunch_000.ogg" id="1_0ltun"]
 [ext_resource type="Script" uid="uid://dnqcg6lff1m84" path="res://shooting/bullet_types/bullet_type.gd" id="1_3i5np"]
 [ext_resource type="Texture2D" uid="uid://dd541qkjfpw3t" path="res://assets/bullet.png" id="2_ct557"]
 
