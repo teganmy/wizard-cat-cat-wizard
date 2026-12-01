@@ -12,7 +12,9 @@ height = 32.0
 radius = 18.0
 height = 50.0
 
-[node name="Shopkeeper" type="StaticBody2D" unique_id=1160917847]
+[node name="Shopkeeper" type="CharacterBody2D" unique_id=1347883770]
+collision_mask = 3
+motion_mode = 1
 script = ExtResource("1_cd8th")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1518237708]
