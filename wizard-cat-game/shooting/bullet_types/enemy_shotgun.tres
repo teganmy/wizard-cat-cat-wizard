@@ -2,11 +2,11 @@
 
 [ext_resource type="AudioStream" uid="uid://cil7g2vxrxl36" path="res://assets/audio/newscifi/explosionCrunch_000.ogg" id="1_7hy0h"]
 [ext_resource type="Script" uid="uid://dnqcg6lff1m84" path="res://shooting/bullet_types/bullet_type.gd" id="1_o5h7m"]
-[ext_resource type="Texture2D" uid="uid://1x47pqeyrbca" path="res://assets/bullet_default.png" id="2_kqntp"]
+[ext_resource type="Texture2D" uid="uid://dd541qkjfpw3t" path="res://assets/bullet.png" id="3_7hy0h"]
 
 [resource]
 script = ExtResource("1_o5h7m")
-sprite = ExtResource("2_kqntp")
+sprite = ExtResource("3_7hy0h")
 modulate = Color(0.6452242, 1, 0.7446848, 1)
 particle_modulate = Color(0.45630568, 0.7609128, 7.70092e-07, 1)
 speed = 300.0

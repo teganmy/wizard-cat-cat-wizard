@@ -12,12 +12,15 @@ height = 32.0
 radius = 18.0
 height = 50.0
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gpvk7"]
+
 [node name="Shopkeeper" type="CharacterBody2D" unique_id=1347883770]
 collision_mask = 3
 motion_mode = 1
 script = ExtResource("1_cd8th")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1518237708]
+texture_filter = 1
 texture = ExtResource("1_kxpjl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1500869401]
@@ -30,5 +33,25 @@ hint = "E to shop"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=66059909]
 shape = SubResource("CapsuleShape2D_w6s7f")
+
+[node name="Label" type="Label" parent="." unique_id=1798390930]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -23.0
+offset_top = -62.0
+offset_right = 23.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gpvk7")
+text = "Shop"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="interact" from="InteractionArea" to="." method="_on_interaction_area_interact"]
