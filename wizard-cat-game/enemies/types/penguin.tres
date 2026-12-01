@@ -21,7 +21,7 @@ metadata/_custom_type_script = "uid://drq0y0x2llhhg"
 [resource]
 script = ExtResource("2_qcern")
 sprite = ExtResource("5_hq2kt")
-max_health = 3
+max_health = 2
 contact_damage = 2
 wait_time = 2.0
 shooter = false
