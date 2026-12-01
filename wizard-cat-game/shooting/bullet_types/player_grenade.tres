@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cjrcsfbktgvmi" path="res://shooting/explosion.tscn" id="1_1t3gb"]
 [ext_resource type="Script" uid="uid://dnqcg6lff1m84" path="res://shooting/bullet_types/bullet_type.gd" id="1_7d6tv"]
+[ext_resource type="AudioStream" uid="uid://lpl27myqxo6g" path="res://assets/audio/newscifi/explosionCrunch_004.ogg" id="1_aumls"]
 [ext_resource type="Texture2D" uid="uid://c4kcmbo5n5jnc" path="res://assets/grenade.png" id="3_1t3gb"]
 
 [sub_resource type="Curve" id="Curve_1t3gb"]
@@ -21,4 +22,5 @@ collision_layer = null
 collision_mask = 17
 hitbox_layer = null
 hitbox_mask = 16
+fire_sound = ExtResource("1_aumls")
 metadata/_custom_type_script = "uid://dnqcg6lff1m84"

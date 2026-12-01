@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="BulletType" format=3 uid="uid://duw8u166qma1k"]
 
 [ext_resource type="PackedScene" uid="uid://dyefh03wem41k" path="res://shooting/cone_bullet.tscn" id="1_elu66"]
+[ext_resource type="AudioStream" uid="uid://boq6cubkcrhb5" path="res://assets/audio/newscifi/forceField_001.ogg" id="2_cgi4b"]
 [ext_resource type="Script" uid="uid://dnqcg6lff1m84" path="res://shooting/bullet_types/bullet_type.gd" id="2_cmaaf"]
 
 [resource]
@@ -12,4 +13,5 @@ collision_mask = null
 hitbox_layer = null
 hitbox_mask = 8
 custom_bullet_scene = ExtResource("1_elu66")
+fire_sound = ExtResource("2_cgi4b")
 metadata/_custom_type_script = "uid://dnqcg6lff1m84"

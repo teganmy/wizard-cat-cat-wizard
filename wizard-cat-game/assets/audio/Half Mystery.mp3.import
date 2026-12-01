@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/Half Mystery.mp3-08a5694a8ad2eed9eb16ddae4ae8
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0

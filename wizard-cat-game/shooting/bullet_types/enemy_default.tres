@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="BulletType" format=3 uid="uid://deotln05wb6bu"]
 
+[ext_resource type="AudioStream" uid="uid://mlcnte5v8ti1" path="res://assets/audio/newscifi/impactMetal_004.ogg" id="1_rg34y"]
 [ext_resource type="Script" uid="uid://dnqcg6lff1m84" path="res://shooting/bullet_types/bullet_type.gd" id="1_t61cl"]
 [ext_resource type="Texture2D" uid="uid://bomglkj44uho0" path="res://assets/portal.png" id="2_xp074"]
 
@@ -13,4 +14,5 @@ collision_layer = null
 collision_mask = 1
 hitbox_layer = null
 hitbox_mask = 8
+fire_sound = ExtResource("1_rg34y")
 metadata/_custom_type_script = "uid://dnqcg6lff1m84"

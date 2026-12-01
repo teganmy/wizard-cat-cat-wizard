@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/Deliberate Thought.mp3-a82bbc63d6c70f0ab0c1df
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0
