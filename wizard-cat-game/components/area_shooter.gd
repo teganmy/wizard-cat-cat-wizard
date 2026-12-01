@@ -12,8 +12,13 @@ var state: STATE = STATE.READY
 var cooldown_timer: Timer
 signal fired(cooldown: float)
 signal ready_to_fire
+var _sound: AudioStreamPlayer2D
 
 func _ready() -> void:
+	_sound = AudioStreamPlayer2D.new()
+	_sound.max_polyphony = 4
+	_sound.max_distance = 600.0
+	add_child(_sound)
 	_default_bullet_scene = bullet_scene
 	if bullet_type and firing_pattern:
 		configure(bullet_type, firing_pattern)
@@ -50,6 +55,10 @@ func fire(target: Vector2) -> Array[Node2D]:
 			if cooldown > 0:
 				cooldown_timer.start(cooldown)
 			fired.emit(cooldown)
+			if bullet_type and bullet_type.fire_sound:
+				_sound.stream = bullet_type.fire_sound
+				_sound.pitch_scale = randf_range(0.92, 1.08)
+				_sound.play()
 	return bullets
 
 func _change_state(new_state: STATE) -> void:

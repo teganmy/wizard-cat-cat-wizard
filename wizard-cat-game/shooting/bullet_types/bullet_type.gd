@@ -21,3 +21,5 @@ extends Resource
 @export_custom(PROPERTY_HINT_LINK, "") var scale: Vector2 = Vector2(1.0,1.0)
 @export_group("Overrides")
 @export var custom_bullet_scene: PackedScene
+@export_group("Audio")
+@export var fire_sound: AudioStream

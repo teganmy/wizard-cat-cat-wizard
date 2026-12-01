@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="BulletType" format=3 uid="uid://5pybndvweiqm"]
 
+[ext_resource type="AudioStream" uid="uid://b0u07m0n0kiwq" path="res://assets/audio/789793__quatricise__pop-4.wav" id="1_meysu"]
 [ext_resource type="PackedScene" uid="uid://d21sbo3ste1d1" path="res://shooting/bubble_pop.tscn" id="1_w2s2q"]
 [ext_resource type="Script" uid="uid://dnqcg6lff1m84" path="res://shooting/bullet_types/bullet_type.gd" id="2_meysu"]
 [ext_resource type="Texture2D" uid="uid://ram5vi07nmck" path="res://assets/bubble.png" id="3_w2s2q"]
@@ -22,4 +23,5 @@ collision_mask = 1
 hitbox_layer = null
 hitbox_mask = 16
 scale = Vector2(1.5, 1.5)
+fire_sound = ExtResource("1_meysu")
 metadata/_custom_type_script = "uid://dnqcg6lff1m84"
