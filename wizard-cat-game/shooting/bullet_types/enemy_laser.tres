@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://hg8mjeac85ot" path="res://shooting/laser_bullet.tscn" id="1_7r6um"]
 [ext_resource type="Script" uid="uid://dnqcg6lff1m84" path="res://shooting/bullet_types/bullet_type.gd" id="2_2plhd"]
+[ext_resource type="AudioStream" uid="uid://bylvwlsggvftj" path="res://assets/audio/newscifi/laserRetro_002.ogg" id="2_tayev"]
 
 [resource]
 script = ExtResource("2_2plhd")
@@ -11,4 +12,5 @@ collision_mask = null
 hitbox_layer = null
 hitbox_mask = 9
 custom_bullet_scene = ExtResource("1_7r6um")
+fire_sound = ExtResource("2_tayev")
 metadata/_custom_type_script = "uid://dnqcg6lff1m84"

@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="BulletType" format=3 uid="uid://d0j0frwpav6jk"]
 
+[ext_resource type="AudioStream" uid="uid://by4ch3cutdti1" path="res://assets/audio/kenney_impact-sounds/Audio/impactGlass_medium_004.ogg" id="1_7hy0h"]
 [ext_resource type="Script" uid="uid://dnqcg6lff1m84" path="res://shooting/bullet_types/bullet_type.gd" id="1_o5h7m"]
 [ext_resource type="Texture2D" uid="uid://1x47pqeyrbca" path="res://assets/bullet_default.png" id="2_kqntp"]
 
@@ -15,4 +16,5 @@ collision_mask = 1
 hitbox_layer = null
 hitbox_mask = 8
 scale = Vector2(0.5, 0.5)
+fire_sound = ExtResource("1_7hy0h")
 metadata/_custom_type_script = "uid://dnqcg6lff1m84"
