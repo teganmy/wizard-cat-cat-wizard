@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://5fb3r7077xy0" path="res://enemies/bosses/boss.tscn" id="21_bnst5"]
 [ext_resource type="PackedScene" uid="uid://hpag36semn3u" path="res://props/portal.tscn" id="21_r3rqs"]
 [ext_resource type="Resource" uid="uid://c8dcy74pqtsba" path="res://enemies/bosses/defs/ice_boss.tres" id="21_sa2fs"]
+[ext_resource type="AudioStream" uid="uid://c4hjufjxan2fq" path="res://assets/audio/Mesmerizing Galaxy Loop.mp3" id="24_8efbt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gpvk7"]
 size = Vector2(344, 346)
@@ -426,3 +427,8 @@ min_loot_override = 15
 position = Vector2(-264, -272)
 max_loot_override = 20
 min_loot_override = 15
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=931645231]
+stream = ExtResource("24_8efbt")
+autoplay = true
+stream_paused = true

@@ -20,11 +20,12 @@
 [ext_resource type="PackedScene" uid="uid://bva015hvaya2e" path="res://props/vase.tscn" id="17_ri0ma"]
 [ext_resource type="Script" uid="uid://b5qmnxsgil7fy" path="res://components/boss_room.gd" id="18_8a2q5"]
 [ext_resource type="Resource" uid="uid://cl2qmywqwleb2" path="res://enemies/types/penguin.tres" id="19_5pgjh"]
+[ext_resource type="PackedScene" uid="uid://6wbtft5jsl67" path="res://props/laserwall.tscn" id="19_tx2vc"]
+[ext_resource type="AudioStream" uid="uid://j25v4o25k36i" path="res://assets/audio/Danger Storm.mp3" id="20_0w61h"]
 [ext_resource type="PackedScene" uid="uid://5fb3r7077xy0" path="res://enemies/bosses/boss.tscn" id="20_iia07"]
 [ext_resource type="Resource" uid="uid://cnxemjtbpys1o" path="res://enemies/bosses/defs/laser_larry.tres" id="21_cba5x"]
 [ext_resource type="PackedScene" uid="uid://hpag36semn3u" path="res://props/portal.tscn" id="21_vpcij"]
 [ext_resource type="PackedScene" uid="uid://bbhvbmlbu1ne7" path="res://UI/hud.tscn" id="22_capsj"]
-[ext_resource type="AudioStream" uid="uid://dl5jku8tak8s8" path="res://assets/audio/Half Mystery.mp3" id="23_ji1qt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jwmm1"]
 size = Vector2(432, 248)
@@ -186,6 +187,33 @@ position = Vector2(204, -123)
 [node name="Laser2" parent="Room2" unique_id=447143693 instance=ExtResource("16_0w61h")]
 position = Vector2(208, 139)
 
+[node name="LaserWall" parent="Room2" unique_id=753880452 instance=ExtResource("19_tx2vc")]
+position = Vector2(81, -36)
+
+[node name="LaserWall3" parent="Room2" unique_id=1154302420 instance=ExtResource("19_tx2vc")]
+position = Vector2(145, -36)
+
+[node name="LaserWall2" parent="Room2" unique_id=1292011784 instance=ExtResource("19_tx2vc")]
+position = Vector2(113, -36)
+
+[node name="LaserWall4" parent="Room2" unique_id=1627308306 instance=ExtResource("19_tx2vc")]
+position = Vector2(209, 16)
+
+[node name="LaserWall5" parent="Room2" unique_id=2036211114 instance=ExtResource("19_tx2vc")]
+position = Vector2(273, 16)
+
+[node name="LaserWall6" parent="Room2" unique_id=1651930123 instance=ExtResource("19_tx2vc")]
+position = Vector2(241, 16)
+
+[node name="LaserWall7" parent="Room2" unique_id=2049264905 instance=ExtResource("19_tx2vc")]
+position = Vector2(80, 90)
+
+[node name="LaserWall8" parent="Room2" unique_id=1442194925 instance=ExtResource("19_tx2vc")]
+position = Vector2(144, 90)
+
+[node name="LaserWall9" parent="Room2" unique_id=240624836 instance=ExtResource("19_tx2vc")]
+position = Vector2(112, 90)
+
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1406832674]
 
 [node name="HUD" parent="CanvasLayer" unique_id=1381849764 instance=ExtResource("22_capsj")]
@@ -193,7 +221,7 @@ visible = false
 metadata/_edit_lock_ = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=260318053]
-stream = ExtResource("23_ji1qt")
+stream = ExtResource("20_0w61h")
 autoplay = true
 parameters/looping = true
 
@@ -208,7 +236,7 @@ metadata/_custom_type_script = "uid://r7m3l5eq4nij"
 tile_map_data = PackedByteArray("AAAqAP3/BAAAAAAAAAArAP3/BAAAAAAAAAAsAP3/BAAAAAAAAAAtAP3/BAAAAAAAAAAuAP3/BAAAAAAAAAAvAP3/BAAAAAAAAAAwAP3/BAAAAAAAAAAxAP3/BAAAAAAAAAAyAP3/BAAAAAAAAAAzAP3/BAAAAAAAAAA0AP3/BAAAAAAAAAA1AP3/BAAAAAAAAAA2AP3/BAAAAAAAAAAqAAEABAAAAAAAAAArAAEABAAAAAAAAAAsAAEABAAAAAAAAAAtAAEABAAAAAAAAAAuAAEABAAAAAAAAAAvAAEABAAAAAAAAAAwAAEABAAAAAAAAAAxAAEABAAAAAAAAAAyAAEABAAAAAAAAAAzAAEABAAAAAAAAAA0AAEABAAAAAAAAAA1AAEABAAAAAAAAAA3AP3/BAAAAAAAAAA4AP3/BAAAAAAAAAA5AP3/BAAAAAAAAAA5AP7/BAAAAAAAAAA5AP//BAAAAAAAAAA5AAAABAAAAAAAAAA5AAEABAAAAAAAAAA5AAIABAAAAAAAAAA5AAMABAAAAAAAAAA5AAQABAAAAAAAAAA5AAUABAAAAAAAAAA1AAIABAAAAAAAAAA1AAMABAAAAAAAAAA1AAQABAAAAAAAAAA1AAUABAAAAAAAAAA4AAUABgAAAAAAAAA3AAUABgAAAAAAAAA2AAUABgAAAAAAAAA2AAQABgAAAAAAAAA3AAQABgAAAAAAAAA4AAQABgAAAAAAAAA4AAMABgAAAAAAAAA3AAMABgAAAAAAAAA2AAMABgAAAAAAAAA2AAIABgAAAAAAAAA2AAEABgAAAAAAAAA3AAEABgAAAAAAAAA3AAIABgAAAAAAAAA4AAIABgAAAAAAAAA4AAEABgAAAAAAAAA4AAAABgAAAAAAAAA4AP//BgAAAAAAAAA3AP//BgAAAAAAAAA3AAAABgAAAAAAAAA2AAAABgAAAAAAAAA2AP//BgAAAAAAAAA2AP7/BgAAAAAAAAA3AP7/BgAAAAAAAAA4AP7/BgAAAAAAAAA1AP7/BgAAAAAAAAA0AP7/BgAAAAAAAAAzAP7/BgAAAAAAAAAyAP7/BgAAAAAAAAAxAP7/BgAAAAAAAAAwAP7/BgAAAAAAAAAvAP7/BgAAAAAAAAAuAP7/BgAAAAAAAAAuAP//BgAAAAAAAAAtAP//BgAAAAAAAAAtAP7/BgAAAAAAAAAsAP7/BgAAAAAAAAArAP7/BgAAAAAAAAAqAP7/BgAAAAAAAAAqAP//BgAAAAAAAAAqAAAABgAAAAAAAAArAAAABgAAAAAAAAAsAAAABgAAAAAAAAAtAAAABgAAAAAAAAAuAAAABgAAAAAAAAAvAAAABgAAAAAAAAAwAAAABgAAAAAAAAAxAAAABgAAAAAAAAAyAAAABgAAAAAAAAAzAAAABgAAAAAAAAA0AAAABgAAAAAAAAA1AAAABgAAAAAAAAA1AP//BgAAAAAAAAA0AP//BgAAAAAAAAAzAP//BgAAAAAAAAAyAP//BgAAAAAAAAAxAP//BgAAAAAAAAAwAP//BgAAAAAAAAArAP//BgAAAAAAAAAsAP//BgAAAAAAAAAvAP//BgAAAAAAAAA=")
 tile_set = ExtResource("5_um6gq")
 
-[node name="Candle" parent="Room3" unique_id=753880452 instance=ExtResource("15_xgjcv")]
+[node name="Candle" parent="Room3" unique_id=160654926 instance=ExtResource("15_xgjcv")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(538, 583)
 
@@ -279,6 +307,63 @@ position = Vector2(856, 528)
 
 [node name="Chest2" parent="Room4" unique_id=719171599 instance=ExtResource("14_dq2bf")]
 position = Vector2(928, 528)
+
+[node name="LaserWall" parent="Room4" unique_id=908634896 instance=ExtResource("19_tx2vc")]
+position = Vector2(722, 604)
+
+[node name="LaserWall3" parent="Room4" unique_id=1178816064 instance=ExtResource("19_tx2vc")]
+position = Vector2(786, 604)
+
+[node name="LaserWall2" parent="Room4" unique_id=555583003 instance=ExtResource("19_tx2vc")]
+position = Vector2(754, 604)
+
+[node name="LaserWall4" parent="Room4" unique_id=880720528 instance=ExtResource("19_tx2vc")]
+position = Vector2(848, 669)
+
+[node name="LaserWall5" parent="Room4" unique_id=523678476 instance=ExtResource("19_tx2vc")]
+position = Vector2(892, 689)
+
+[node name="LaserWall6" parent="Room4" unique_id=956491289 instance=ExtResource("19_tx2vc")]
+position = Vector2(860, 689)
+rotation = 4.712389
+
+[node name="LaserWall7" parent="Room4" unique_id=232331889 instance=ExtResource("19_tx2vc")]
+position = Vector2(924, 709)
+rotation = 1.5707964
+
+[node name="LaserWall8" parent="Room4" unique_id=1935246611 instance=ExtResource("19_tx2vc")]
+position = Vector2(968, 730)
+rotation = 1.5707964
+
+[node name="LaserWall9" parent="Room4" unique_id=2126539870 instance=ExtResource("19_tx2vc")]
+position = Vector2(936, 709)
+
+[node name="LaserWall10" parent="Room4" unique_id=152919717 instance=ExtResource("19_tx2vc")]
+position = Vector2(998, 637)
+
+[node name="LaserWall11" parent="Room4" unique_id=1636625883 instance=ExtResource("19_tx2vc")]
+position = Vector2(1042, 657)
+
+[node name="LaserWall12" parent="Room4" unique_id=1551104878 instance=ExtResource("19_tx2vc")]
+position = Vector2(1010, 657)
+rotation = 4.712389
+
+[node name="LaserWall13" parent="Room4" unique_id=1962881784 instance=ExtResource("19_tx2vc")]
+position = Vector2(1074, 677)
+rotation = 1.5707964
+
+[node name="LaserWall14" parent="Room4" unique_id=1372631921 instance=ExtResource("19_tx2vc")]
+position = Vector2(1118, 698)
+rotation = 1.5707964
+
+[node name="LaserWall15" parent="Room4" unique_id=382861121 instance=ExtResource("19_tx2vc")]
+position = Vector2(1086, 677)
+
+[node name="Vase" parent="Room4" unique_id=1017960584 instance=ExtResource("17_ri0ma")]
+position = Vector2(688, 686)
+
+[node name="Vase2" parent="Room4" unique_id=700835645 instance=ExtResource("17_ri0ma")]
+position = Vector2(819, 782)
 
 [node name="BossRoom" type="Area2D" parent="." unique_id=229873066 node_paths=PackedStringArray("boss_spawner", "lockables")]
 collision_mask = 2

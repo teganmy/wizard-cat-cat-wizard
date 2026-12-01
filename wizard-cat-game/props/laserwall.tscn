@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://6wbtft5jsl67"]
+
+[ext_resource type="Texture2D" uid="uid://b78bqrsyawdxv" path="res://assets/laserwall_.png" id="1_nabr7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jwmm1"]
+size = Vector2(32, 12)
+
+[node name="LaserWall" type="StaticBody2D" unique_id=753880452]
+texture_filter = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1517613627]
+texture = ExtResource("1_nabr7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=532223559]
+position = Vector2(0, 10)
+shape = SubResource("RectangleShape2D_jwmm1")

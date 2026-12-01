@@ -25,7 +25,7 @@ collision_layer = 0
 texture = ExtResource("1_tcgl6")
 
 [node name="PointLight2D" type="PointLight2D" parent="Sprite2D" unique_id=1756924679]
-color = Color(1, 0.63529414, 0.13333334, 1)
+color = Color(0.9198125, 0.6768561, 0.3580181, 1)
 shadow_filter = 1
 texture = SubResource("GradientTexture2D_jwmm1")
 
