@@ -8,6 +8,5 @@
 script = ExtResource("1_yrugv")
 sprite = ExtResource("3_jveji")
 value = 0
-tint = Color(1, 0.53333336, 1, 1)
 attack = ExtResource("1_jveji")
 metadata/_custom_type_script = "uid://qiyo0f705gt"
