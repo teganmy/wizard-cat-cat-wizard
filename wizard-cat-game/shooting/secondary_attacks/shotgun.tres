@@ -3,7 +3,7 @@
 [ext_resource type="Resource" uid="uid://dhpiibg4jam7c" path="res://shooting/bullet_types/player_shotgun.tres" id="1_chiud"]
 [ext_resource type="Script" uid="uid://c5b021votofrj" path="res://shooting/secondary_attack.gd" id="1_jon5o"]
 [ext_resource type="Resource" uid="uid://chn81rhrxewky" path="res://shooting/firing_patterns/player_shotgun.tres" id="2_chiud"]
-[ext_resource type="Texture2D" uid="uid://dhtpiyohp7lug" path="res://assets/snail.png" id="3_q124r"]
+[ext_resource type="Texture2D" uid="uid://bu0q26x36vbcn" path="res://assets/wizardhat_.png" id="3_q124r"]
 
 [resource]
 script = ExtResource("1_jon5o")

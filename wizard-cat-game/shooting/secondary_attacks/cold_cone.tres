@@ -3,7 +3,7 @@
 [ext_resource type="Resource" uid="uid://rgu3da2tsg6y" path="res://shooting/bullet_types/cold_cone.tres" id="1_0nxpb"]
 [ext_resource type="Script" uid="uid://c5b021votofrj" path="res://shooting/secondary_attack.gd" id="1_yrfxf"]
 [ext_resource type="Resource" uid="uid://c40sr0qbbkjxb" path="res://shooting/firing_patterns/cold_cone.tres" id="2_ewiqr"]
-[ext_resource type="Texture2D" uid="uid://c5k2tuulh4ajs" path="res://assets/penguin.png" id="3_0nxpb"]
+[ext_resource type="Texture2D" uid="uid://dyvn6depqucvl" path="res://assets/snowflake.png" id="3_0nxpb"]
 
 [resource]
 script = ExtResource("1_yrfxf")
